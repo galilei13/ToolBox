@@ -1,11 +1,17 @@
 # ToolBox
 
+<p align="center">
+  <img src="docs/toolbox-logo.png" width="128" height="128" alt="ToolBox app icon">
+</p>
+
 ToolBox manages local servers from the macOS menu bar. Start and stop servers,
 open them in your browser, read their logs, and choose which ones start when
 you log in. The built-in status server at `http://127.0.0.1:5050/` is included
 by default.
 
-<img src="docs/toolbox-menu.png" width="320" alt="ToolBox menu with three example servers, start and stop controls, and an Anti Sleep switch">
+<p align="center">
+  <img src="docs/toolbox-menu.png" width="320" alt="ToolBox menu with three example servers, start and stop controls, and an Anti Sleep switch">
+</p>
 
 ## Install
 

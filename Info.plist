@@ -10,6 +10,8 @@
 	<string>local.alitoolbox.ToolBox</string>
 	<key>CFBundleName</key>
 	<string>ToolBox</string>
+	<key>CFBundleIconFile</key>
+	<string>ToolBox.icns</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
