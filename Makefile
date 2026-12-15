@@ -18,6 +18,7 @@ build: $(SPARKLE)/.verified
 	done
 	xcrun lipo -create $(ARCH_BINARIES) -output "$(APP)/Contents/MacOS/ToolBox"
 	ditto "$(SPARKLE)/Sparkle.framework" "$(APP)/Contents/Frameworks/Sparkle.framework"
+	cp LICENSE "$(APP)/Contents/Resources/ToolBox-LICENSE.txt"
 	cp "$(SPARKLE)/LICENSE" "$(APP)/Contents/Resources/Sparkle-LICENSE.txt"
 	codesign --force --sign - "$(APP)"
 	codesign --verify --deep --strict "$(APP)"
