@@ -16,6 +16,8 @@ final class ToolBoxApp: NSObject, NSApplicationDelegate, NSPopoverDelegate {
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         configurePopover()
+        // Start Sparkle's scheduler even when Settings is never opened.
+        _ = updater
         login.registerOnFirstLaunch()
         store.startAtLogin()
     }

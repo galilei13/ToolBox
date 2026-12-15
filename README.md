@@ -5,7 +5,14 @@ open them in your browser, read their logs, and choose which ones start when
 you log in. The built-in status server at `http://127.0.0.1:5050/` is included
 by default.
 
-## Install from source
+## Install
+
+Download the DMG from [GitHub Releases](https://github.com/galilei13/ToolBox/releases/latest),
+open it, and drag **ToolBox** into **Applications**. The release notes list
+the DMG’s Apple notarization status. macOS may block a non-notarized download
+under its default Gatekeeper settings. Building from source is also available.
+
+### Build from source
 
 Build on macOS with Xcode or Xcode Command Line Tools installed. ToolBox runs on
 macOS 13 or later.
@@ -55,10 +62,11 @@ Use **Refresh** to reload output and **Copy** to copy the displayed text.
 
 ## Updates
 
-Open **Settings → Check for Updates…** to check GitHub Releases. When a signed
-app release is available, Sparkle can download it, replace ToolBox, and relaunch
-the app with your saved settings. ToolBox shuts down the servers it manages
-before quitting. Keep the app in a writable Applications folder to allow updates.
+ToolBox checks GitHub Releases about once every 24 hours while it is running.
+Open **Settings → Check for Updates…** to check immediately. When a signed
+update is available, Sparkle asks before installing it and relaunches the
+app with your saved settings. ToolBox shuts down the servers it manages before
+quitting. Keep the app in a writable Applications folder to allow updates.
 
 If the [latest GitHub release](https://github.com/galilei13/ToolBox/releases/latest)
 contains source code only, update a source checkout with `git pull --ff-only`,
