@@ -54,6 +54,13 @@ struct ServerSettings: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(12)
             .background(ToolBoxTheme.surface, in: RoundedRectangle(cornerRadius: 15))
+
+            if let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String {
+                Text("Version \(version)")
+                    .font(.footnote.monospacedDigit())
+                    .foregroundStyle(ToolBoxTheme.secondaryText)
+                    .frame(maxWidth: .infinity, alignment: .trailing)
+            }
         }
         .padding(20)
         .frame(width: 570, height: 400)

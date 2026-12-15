@@ -5,6 +5,8 @@ open them in your browser, read their logs, and choose which ones start when
 you log in. The built-in status server at `http://127.0.0.1:5050/` is included
 by default.
 
+<img src="docs/toolbox-menu.png" width="320" alt="ToolBox menu with three example servers, start and stop controls, and an Anti Sleep switch">
+
 ## Install
 
 Download the DMG from [GitHub Releases](https://github.com/galilei13/ToolBox/releases/latest),
