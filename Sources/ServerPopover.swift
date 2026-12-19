@@ -79,7 +79,7 @@ struct ServerPopover: View {
             let binding = Binding(get: { antiSleep.isEnabled }, set: antiSleep.setEnabled)
             Toggle("Anti Sleep", isOn: binding)
                 .toggleStyle(AntiSleepToggleStyle())
-                .help(antiSleep.isEnabled ? "Allow normal idle sleep" : "Prevent idle system sleep")
+                .help(antiSleep.isEnabled ? "Allow normal display and system sleep" : "Keep the display and Mac awake while idle")
         }
         .padding(.horizontal, 10)
         .frame(height: rowHeight)

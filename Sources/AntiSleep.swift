@@ -23,7 +23,7 @@ final class AntiSleep: ObservableObject {
         } else {
             var id: IOPMAssertionID = 0
             let result = IOPMAssertionCreateWithName(
-                kIOPMAssertionTypePreventUserIdleSystemSleep as CFString,
+                kIOPMAssertionTypePreventUserIdleDisplaySleep as CFString,
                 IOPMAssertionLevel(kIOPMAssertionLevelOn),
                 "ToolBox Anti Sleep" as CFString,
                 &id

@@ -45,10 +45,10 @@ buttons to control each server and **OPEN** to open its URL in your default
 browser. A command may take a moment to begin listening after its process starts.
 Use **Quit** to stop the servers ToolBox started and close the app.
 
-Turn on **Anti Sleep** to keep the Mac awake while idle, even if the display
-goes to sleep. Turn it off to resume the usual sleep behavior. It starts off
-when ToolBox opens and is released when ToolBox quits. Closing the lid or
-choosing Sleep can still put the Mac to sleep.
+Turn on **Anti Sleep** to keep the display on and the Mac awake while idle.
+Turn it off to resume the usual sleep behavior. It starts off when ToolBox opens
+and is released when ToolBox quits. Closing the lid or choosing Sleep can
+still put the Mac to sleep.
 
 ## Add a server
 
